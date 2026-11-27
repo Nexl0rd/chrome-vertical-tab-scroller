@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="NEXL0RD-Logo-1024.png" width="190" alt="NEXL0RD Logo">
+  <img src="logo-chrome.ico" width="190" alt="NEXL0RD Logo">
 </p>
 
 <h1 align="center">CHROME VERTICAL TAB SCROLLER</h1>
