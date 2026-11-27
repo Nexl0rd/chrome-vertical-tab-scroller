@@ -1,41 +1,96 @@
-# Chrome Vertical Tab Scroller
+ <p align="center">
+  <img src="NEXL0RD-Logo-1024.png" width="190" alt="NEXL0RD Logo">
+</p>
 
-A small AutoHotkey v2 utility for switching Google Chrome tabs with the mouse wheel over Chrome's left-side vertical tab panel.
+<h1 align="center">CHROME VERTICAL TAB SCROLLER</h1>
 
-## Behavior
+<p align="center">
+  <strong>Navigate your tabs. Without touching them.</strong>
+</p>
 
-- Mouse wheel up over the left 190 px of Chrome: previous tab (`Ctrl+PageUp`)
-- Mouse wheel down over the left 190 px of Chrome: next tab (`Ctrl+PageDown`)
-- The hit area follows Chrome's client area when the window is moved or resized.
-- Mouse-wheel scrolling elsewhere is left alone.
+<p align="center">
+  <img src="https://img.shields.io/badge/PLATFORM-WINDOWS-00D9E8?style=flat-square">
+  <img src="https://img.shields.io/badge/BUILT%20WITH-AUTOHOTKEY%20V2-white?style=flat-square">
+  <img src="https://img.shields.io/badge/LICENSE-MIT-00D9E8?style=flat-square">
+</p>
 
-## Requirements
+---
 
-- Windows
-- AutoHotkey v2 to run the `.ahk` source directly
+## `01 // OVERVIEW`
 
-## Run
+A lightweight Windows utility that transforms your mouse wheel into a vertical tab navigation controller for Google Chrome.
 
-Double-click `Chrome-Vertical-Tab-Scroller.ahk` after installing AutoHotkey v2.
+No clicking. No hunting for tabs. Just scroll.
 
-To build an executable, use the official Ahk2Exe compiler with an AutoHotkey v2 64-bit base file. The tested executable can be distributed alongside this source, but users should be able to inspect and build from the source.
+Designed for Chrome's vertical tab sidebar, providing fast and intuitive tab switching without interfering with normal webpage scrolling.
 
-## Configuration
+## `02 // CORE FUNCTIONALITY`
 
-In the source, change:
+```ini
+[ INPUT_CONFIGURATION ]
 
-```ahk
-SIDEBAR_WIDTH := 190
+MOUSE_WHEEL_UP   = PREVIOUS TAB
+MOUSE_WHEEL_DOWN = NEXT TAB
+
+[ KEYBOARD_MAPPING ]
+
+PREVIOUS_TAB = CTRL + PAGE_UP
+NEXT_TAB     = CTRL + PAGE_DOWN
+
+[ DETECTION ]
+
+TARGET        = GOOGLE CHROME
+ACTIVE_ZONE   = LEFT SIDEBAR
+ZONE_WIDTH    = 190 PX
 ```
 
-to adjust the width of the active strip in pixels.
+## `03 // FEATURES`
 
-## Inspiration
+- **Instant Navigation** — Switch tabs using the mouse wheel.
+- **Dynamic Window Detection** — Adapts to Chrome's window position and size.
+- **Window Support** — Works with maximized and windowed Chrome.
+- **Smart Activation** — Only responds when scrolling over the designated sidebar area.
+- **Lightweight** — Runs quietly in the background.
+- **Standalone Executable** — No separate AutoHotkey installation needed when using the compiled version.
 
-This small vertical-sidebar adaptation was inspired by the idea of mouse-wheel tab switching in
-[nurupo/chrome-mouse-wheel-tab-scroller](https://github.com/nurupo/chrome-mouse-wheel-tab-scroller).
-This implementation is a separate, minimal AutoHotkey v2 script; it does not include that project's AutoIt source.
+## `04 // INSTALLATION`
 
-## Status
+1. Download the latest `.exe` from [Releases](../../releases).
+2. Run `Chrome-Vertical-Tab-Scroller.exe`.
+3. Open Google Chrome with Vertical Tabs enabled.
+4. Move your cursor over the left sidebar.
+5. Scroll up or down to navigate.
 
-Personal/community utility. Tested by the author on their Chrome setup; behavior may vary with Chrome UI changes, display scaling, and Windows configurations.
+## `05 // REQUIREMENTS`
+
+| Component | Requirement |
+|---|---|
+| Operating System | Windows 10 / 11 |
+| Browser | Google Chrome |
+| Browser Feature | Vertical Tabs |
+| Runtime | AutoHotkey v2 (source execution only) |
+
+## `06 // SOURCE CODE`
+
+The project is written in AutoHotkey v2.
+
+Feel free to explore, modify and improve the source code.
+
+## `07 // PROJECT INFORMATION`
+
+```text
+PROJECT    : CHROME VERTICAL TAB SCROLLER
+DEVELOPER  : NEXL0RD
+VERSION    : 1.0.0
+LANGUAGE   : AUTOHOTKEY V2
+LICENSE    : MIT
+STATUS     : RELEASE
+```
+
+---
+
+<p align="center">
+  <strong>NEXL0RD</strong>
+  <br>
+  <code>[ END OF TRANSMISSION ]</code>
+</p>
