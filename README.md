@@ -34,7 +34,7 @@ Designed for Chrome's vertical tab sidebar, providing fast and intuitive tab swi
 ## `DEMONSTRATION // LIVE TAB NAVIGATION`
 
 <p align="center">
-  <img src="Animeret GitHub-faneblad med markørbevægelser.gif" width="700" alt="Chrome Vertical Tab Scroller demonstration">
+  <img src="Animeret browserrejse gennem populære sider.gif" width="700" alt="Chrome Vertical Tab Scroller demonstration">
 </p>
 
 ---
