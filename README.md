@@ -13,6 +13,13 @@
   <img src="https://img.shields.io/badge/BUILT%20WITH-AUTOHOTKEY%20V2-white?style=flat-square">
   <img src="https://img.shields.io/badge/LICENSE-MIT-00D9E8?style=flat-square">
 </p>
+<h2 align="center">DOWNLOAD // LATEST RELEASE</h2>
+<p align="center">
+  <a href="https://github.com/Nexl0rd/chrome-vertical-tab-scroller/releases/latest">
+    <strong>↓ &nbsp; DOWNLOAD v1.0.0</strong>
+  </a>
+</p>
+
 
 ---
 
