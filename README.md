@@ -31,6 +31,14 @@ No clicking. No hunting for tabs. Just scroll.
 
 Designed for Chrome's vertical tab sidebar, providing fast and intuitive tab switching without interfering with normal webpage scrolling.
 
+## `DEMONSTRATION // LIVE TAB NAVIGATION`
+
+<p align="center">
+  <img src="Animeret GitHub-faneblad med markørbevægelser.gif" width="700" alt="Chrome Vertical Tab Scroller demonstration">
+</p>
+
+---
+
 ## `02 // CORE FUNCTIONALITY`
 
 ```ini
